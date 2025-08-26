@@ -1,0 +1,12 @@
+ALTER TABLE ration.users
+ALTER COLUMN phone_number DROP NOT NULL;
+
+
+ALTER TABLE ration.users
+ALTER COLUMN shop_id DROP NOT NULL;
+
+
+ALTER TABLE ration.users
+ADD COLUMN otp VARCHAR(6),
+ADD COLUMN otp_expiry TIMESTAMP,
+ADD COLUMN email_verified BOOLEAN DEFAULT FALSE;
